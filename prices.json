@@ -1,0 +1,28 @@
+{
+  "currency": "ARS",
+  "items": [
+    {"id": "premium_ametralladora", "name": "Ametralladora Aurora", "price": 4990},
+    {"id": "premium_railgun", "name": "Railgun Titan", "price": 6990},
+    {"id": "premium_dragon", "name": "Lanzallamas Dragon", "price": 5990},
+    {"id": "premium_llamarada", "name": "Poder Llamarada", "price": 3990},
+    {"id": "premium_ventisca", "name": "Poder Ventisca", "price": 3990},
+    {"id": "premium_tormenta", "name": "Poder Tormenta", "price": 4490},
+    {"id": "premium_ciclon", "name": "Poder Ciclon", "price": 4990},
+    {"id": "premium_cash_100", "name": "Bolsa de $100", "price": 990},
+    {"id": "premium_cash_550", "name": "Bolsa de $550", "price": 3990},
+    {"id": "premium_cash_1200", "name": "Cofre de $1200", "price": 7990},
+    {"id": "premium_cash_5000", "name": "Cofre Real de $5000", "price": 14990}
+  ],
+  "itch_pass": {
+    "name": "Pase Premium",
+    "grants": [
+      "premium_ametralladora",
+      "premium_railgun",
+      "premium_dragon",
+      "premium_llamarada",
+      "premium_ventisca",
+      "premium_tormenta",
+      "premium_ciclon"
+    ]
+  }
+}

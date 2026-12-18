@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tormenta-de-globos-pagos
+    runtime: python
+    plan: free
+    buildCommand: "python -m py_compile server.py"
+    startCommand: "python server.py"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: ORDER_SECRET
+        generateValue: true
+      - key: MP_ACCESS_TOKEN
+        sync: false
+      - key: MP_CURRENCY
+        value: ARS
+      - key: MP_SANDBOX
+        value: "0"
+      - key: ITCH_API_KEY
+        sync: false
+      - key: ITCH_GAME_ID
+        sync: false
+      - key: ITCH_PRODUCT_URL
+        sync: false

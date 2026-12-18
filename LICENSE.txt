@@ -1,0 +1,50 @@
+LICENCIA DE USO Y PROPIEDAD INTELECTUAL
+=======================================
+Tormenta de Globos - version 1.8.1
+
+Titular y autor: RAZTAX
+Copyright (c) 2026 RAZTAX. Todos los derechos reservados.
+
+1. PROPIEDAD
+Tormenta de Globos, incluyendo su codigo fuente, escenas, niveles, diseno de
+juego, mecanicas, textos, musica, efectos de sonido, arte pixel, nombre e
+identidad visual, es una obra original creada y titularidad de RAZTAX, salvo
+los componentes de terceros identificados en THIRD_PARTY_NOTICES.txt.
+
+El nombre "Tormenta de Globos", su portada, su icono y sus personajes no pueden
+ser presentados como obra de otra persona ni registrados por terceros.
+
+2. USO PERMITIDO SIN AUTORIZACION ADICIONAL
+- Jugar la copia compilada del juego para uso personal.
+- Hacer copias de seguridad de la copia adquirida para uso propio.
+- Grabar partidas, capturas de pantalla, transmisiones y resenas, incluso
+  monetizadas por la plataforma de video, siempre que se indique claramente:
+  "Tormenta de Globos - creado por RAZTAX".
+
+3. USO PROHIBIDO SIN PERMISO ESCRITO DEL TITULAR
+- Vender, alquilar, sublicenciar, regalar o redistribuir los archivos del juego
+  o versiones modificadas de ellos.
+- Publicar el codigo fuente, los recursos, el ejecutable o el paquete del juego
+  en tiendas, repositorios o sitios de descarga sin autorizacion.
+- Eliminar u ocultar los creditos, avisos de autor o esta licencia.
+- Presentar el juego o sus contenidos como creacion propia de otra persona.
+- Eludir, alterar o bloquear el sistema de compras, licencias o pagos.
+- Descompilar o modificar el ejecutable para obtener el codigo fuente, salvo en
+  los casos en que la ley aplicable lo permita expresamente.
+
+4. COMPRAS Y CONTENIDO PREMIUM
+Las armas legendarias, poderes elementales, paquetes de efectivo y demas
+contenido premium son licencias de uso dentro del juego. Su compra no transfiere
+la propiedad intelectual del juego ni autoriza su redistribucion. Las compras
+asociadas a una ranura se guardan en el archivo de esa ranura.
+
+5. COMPONENTES DE TERCEROS
+Summer Engine, Godot Engine y cualquier otra tecnologia o recurso de terceros
+se rigen por sus propias licencias y avisos incluidos en
+THIRD_PARTY_NOTICES.txt. Esta licencia no reclama titularidad sobre esos
+componentes.
+
+6. ALCANCE
+Para pedir permiso de distribucion comercial, licencias o colaboraciones,
+contacta al titular. Si alguna clausula de esta licencia no fuera aplicable,
+las demas siguen vigentes.
